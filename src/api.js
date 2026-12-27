@@ -1,7 +1,7 @@
 /** The address of the API's total of a list of durations. */
 export function totalUrl(base, durations) {
   const url = new URL("/total", base);
-  for (const duration of durations) url.searchParams.append("d", duration);
+  for (const duration of durations) url.searchParams.append("duration", duration);
   return url.href;
 }
 
