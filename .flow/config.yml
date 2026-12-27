@@ -1,0 +1,24 @@
+tracker:
+  team: KIT
+  repo_label: repo:client
+
+git:
+  base: main
+
+commands:
+  check: npm test
+  qa_up: node scripts/qa-up.mjs
+  qa: node scripts/qa.mjs
+  qa_down: node scripts/qa-down.mjs
+
+models:
+  plan: opus
+  implement: sonnet
+  review: opus
+
+gate:
+  mode: agent
+  labels: [Payments]
+
+loop:
+  max_issues: 1
