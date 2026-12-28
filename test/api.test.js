@@ -5,7 +5,7 @@ import { createApi } from "../scripts/fake-api.mjs";
 import { fetchTotal, totalUrl } from "../src/api.js";
 
 test("totalUrl sends each duration", () => {
-  assert.equal(totalUrl("http://api.test", ["1h", "30m"]), "http://api.test/sum?duration=1h&duration=30m");
+  assert.equal(totalUrl("http://api.test", ["1h", "30m"]), "http://api.test/sum?d=1h&d=30m");
 });
 
 test("fetchTotal gives the API's text, and throws its message when it refuses", async (t) => {
